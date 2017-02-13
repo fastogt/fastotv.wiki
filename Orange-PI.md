@@ -6,6 +6,7 @@ video mali:
 * https://archlinuxarm.org/forum/viewtopic.php?f=33&t=5979
 * http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=53
 * http://linux-sunxi.org/Mali_binary_driver
+* https://community.arm.com/graphics/f/discussions/3656/compiling-mali-400-r4p0-00rel1-driver-on-linux-archlinux-arm-how
 
 `lsmod`
 `modprobe mali`
