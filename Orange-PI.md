@@ -8,3 +8,5 @@ video mali:
 
 audio:
 * https://forum.armbian.com/index.php/topic/1960-guide-configuring-orange-pi-pc-for-analog-line-out-jack-audio-output-and-simultaneous-hdmi-output-with-software-mixing/
+
+speaker-test  -D hw:0 -c2
