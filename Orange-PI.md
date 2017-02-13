@@ -7,6 +7,10 @@ video mali:
 * http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=53
 * http://linux-sunxi.org/Mali_binary_driver
 
+`lsmod`
+`modprobe mali`
+`modprobe ump`
+
 audio:
 * https://forum.armbian.com/index.php/topic/1960-guide-configuring-orange-pi-pc-for-analog-line-out-jack-audio-output-and-simultaneous-hdmi-output-with-software-mixing/
 * http://www.alsa-project.org/main/index.php/Download
