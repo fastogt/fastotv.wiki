@@ -18,5 +18,6 @@ audio:
 * https://forum.armbian.com/index.php/topic/1960-guide-configuring-orange-pi-pc-for-analog-line-out-jack-audio-output-and-simultaneous-hdmi-output-with-software-mixing/
 * http://www.alsa-project.org/main/index.php/Download
 * http://ulyssesonline.com/2012/09/04/install-alsa-audio-driver-on-ubuntu/
+* http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=582
 
 `speaker-test  -D hw:0 -c2`
