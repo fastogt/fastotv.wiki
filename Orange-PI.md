@@ -13,7 +13,11 @@ video mali:
 
 `lsmod`
 `modprobe mali`
+`modprobe drm`
+`modprobe mali_drm`
 `modprobe ump`
+`es2gears`
+'es2_info'
 
 audio:
 * https://forum.armbian.com/index.php/topic/1960-guide-configuring-orange-pi-pc-for-analog-line-out-jack-audio-output-and-simultaneous-hdmi-output-with-software-mixing/
