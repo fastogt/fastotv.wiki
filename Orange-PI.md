@@ -26,3 +26,6 @@ audio:
 * http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=582
 
 `speaker-test  -D hw:0 -c2`
+
+hdmi:
+* http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=566
