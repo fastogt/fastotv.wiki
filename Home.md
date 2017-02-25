@@ -16,7 +16,7 @@ format of this file is next:
 
 where user field for authorization, array of urls it is channels which will be played in players and name field how this channel will be displaying.
 
-other options:
+### Other options:
 * in mostly we using the same options like ffplay, but some was removed
 
 ### Tested OS:
