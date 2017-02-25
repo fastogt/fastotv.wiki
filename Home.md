@@ -3,7 +3,7 @@
 **FastoTV** is a crossplatform tv player. <br />
 
 ### How to use:
-for starting player needed input file which you can specify via -i option (-i file://C:\msys64\home\Sasha\work\playlist.txt)
+for starting player needed input file which you can specify via `-i` option `-i file://C:\msys64\home\Sasha\work\playlist.txt`
 format of this file is next:
 
 `{"user":"alex", `
