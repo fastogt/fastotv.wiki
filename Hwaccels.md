@@ -18,7 +18,7 @@
 1. Add "contrib" and "non-free" components to /etc/apt/sources.list:\
 `deb http://httpredir.debian.org/debian/ jessie main contrib non-free`
 2. Update the list of available packages. Install the appropriate linux-headers and fglrx-driver packages:\
-`aptitude update`
+`aptitude update`\
 `aptitude -r install linux-headers-$(uname -r|sed 's,[^-]*-[^-]*-,,') fglrx-driver`
 3. Create an Xorg server configuration file:\
 `aticonfig --initial`
