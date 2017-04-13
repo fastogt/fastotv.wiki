@@ -33,3 +33,6 @@
 4. Restart your system to enable the radeon blacklist. 
 ### helps links:
 * https://wiki.debian.org/ATIProprietary
+
+## OpenGL:
+`glxinfo | grep "OpenGL version"`
