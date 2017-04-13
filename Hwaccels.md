@@ -5,6 +5,8 @@
 * VDPAU
 ## ATI/AMD
 * XvBA
+### helps links:
+https://www.x.org/wiki/RadeonFeature/
 
 # Supported OS:
 ## Windows:
