@@ -10,10 +10,10 @@
 
 ## Install drivers:
 ### Debian 8 (Radeon R5 M255):
-`uname -a`
-`Linux debian 3.16.0-4-amd64 #1 SMP Debian 3.16.39-1+deb8u2 (2017-03-07) x86_64 GNU/Linux`
-`lspci -nn | grep '\[03'`
-`00:02.0 VGA compatible controller [0300]: Intel Corporation Haswell-ULT Integrated Graphics Controller [8086:0a16] (rev 0b)`
+`uname -a`\
+`Linux debian 3.16.0-4-amd64 #1 SMP Debian 3.16.39-1+deb8u2 (2017-03-07) x86_64 GNU/Linux`\
+`lspci -nn | grep '\[03'`\
+`00:02.0 VGA compatible controller [0300]: Intel Corporation Haswell-ULT Integrated Graphics Controller [8086:0a16] (rev 0b)`\
 `0a:00.0 Display controller [0380]: Advanced Micro Devices, Inc. [AMD/ATI] Topaz PRO [Radeon R5 M255] [1002:6901]`
 1. Add "contrib" and "non-free" components to /etc/apt/sources.list:\
 `deb http://httpredir.debian.org/debian/ jessie main contrib non-free`
