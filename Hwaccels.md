@@ -1,3 +1,11 @@
+# Hw technologies:
+## Intel:
+* VAAPI
+## Nvidia:
+* VDPAU
+## ATI/AMD
+* XvBA
+
 # Supported OS:
 ## Windows:
 ### Drivers: 
