@@ -7,7 +7,7 @@ drm:\
 video:\
 drm: radeon
 
-### Debian 8 (Radeon R5 M255):
+### Debian 8:
 **`uname -a`**\
 `Linux debian 3.16.0-4-amd64 #1 SMP Debian 3.16.39-1+deb8u2 (2017-03-07) x86_64 GNU/Linux`\
 **`lspci -nn | grep '\[03'`**\
@@ -23,3 +23,5 @@ drm: radeon
 4. Restart your system to enable the radeon blacklist. 
 ### helps links:
 * https://wiki.debian.org/ATIProprietary
+
+## Windows:
