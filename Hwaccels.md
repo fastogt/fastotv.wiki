@@ -17,6 +17,7 @@ https://www.x.org/wiki/RadeonFeature/
 ### Drivers:
 * VAAPI
 * VDPAU
+* XvBA
 
 ## Install drivers:
 [Radeon R5 M255](https://github.com/fastogt/fastotv/wiki/Radeon-R5-M255)
