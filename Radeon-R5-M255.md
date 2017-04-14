@@ -1,3 +1,8 @@
+## Linux:
+### Kernel drivers:
+video: fglrx\
+drm:
+
 ### Debian 8 (Radeon R5 M255):
 **`uname -a`**\
 `Linux debian 3.16.0-4-amd64 #1 SMP Debian 3.16.39-1+deb8u2 (2017-03-07) x86_64 GNU/Linux`\
