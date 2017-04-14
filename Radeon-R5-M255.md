@@ -1,7 +1,11 @@
 ## Linux:
 ### Kernel drivers:
+**Proprietary:**\
 video: fglrx\
-drm:
+drm:\
+**Open source:**\
+video:\
+drm: radeon
 
 ### Debian 8 (Radeon R5 M255):
 **`uname -a`**\
