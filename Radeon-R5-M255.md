@@ -22,6 +22,7 @@ drm: radeon
 `aticonfig --initial`
 4. Restart your system to enable the radeon blacklist. 
 ### helps links:
-* https://wiki.debian.org/ATIProprietary
+* [Proprietary] (https://wiki.debian.org/ATIProprietary)
+* [Open source] (https://wiki.debian.org/AtiHowTo)
 
 ## Windows:
