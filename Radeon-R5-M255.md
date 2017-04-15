@@ -26,9 +26,9 @@ drm: radeon
 
 6. Check `fglrxinfo` output:\
 `fglrxinfo `
-`display: :0  screen: 0`
-`OpenGL vendor string: Advanced Micro Devices, Inc.`
-`OpenGL renderer string: AMD Radeon R5 M255 `
+`display: :0  screen: 0`\
+`OpenGL vendor string: Advanced Micro Devices, Inc.`\
+`OpenGL renderer string: AMD Radeon R5 M255 `\
 `OpenGL version string: 4.5.13399 Compatibility Profile Context 15.201.1151`
 
 ### helps links:
