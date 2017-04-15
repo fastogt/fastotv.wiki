@@ -18,11 +18,23 @@ drm: radeon
 2. Update the list of available packages. Install the appropriate linux-headers and fglrx-driver packages:\
 `aptitude update`\
 `aptitude -r install linux-headers-$(uname -r|sed 's,[^-]*-[^-]*-,,') fglrx-driver`
-3. Create an Xorg server configuration file:\
+3. Set Ati GPU as primary:\
+`aticonfig --px-dgpu`
+4. Create an Xorg server configuration file:\
 `aticonfig --initial`
-4. Restart your system to enable the radeon blacklist. 
+5. Restart your system to enable the radeon blacklist. 
+
+6. Check `fglrxinfo` output:\
+`fglrxinfo `
+`display: :0  screen: 0`
+`OpenGL vendor string: Advanced Micro Devices, Inc.`
+`OpenGL renderer string: AMD Radeon R5 M255 `
+`OpenGL version string: 4.5.13399 Compatibility Profile Context 15.201.1151`
+
 ### helps links:
 * [Proprietary](https://wiki.debian.org/ATIProprietary)
 * [Open source](https://wiki.debian.org/AtiHowTo)
+
+
 
 ## Windows:
