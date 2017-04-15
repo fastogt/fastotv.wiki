@@ -24,8 +24,8 @@ drm: radeon
 `aticonfig --initial`
 5. Restart your system to enable the radeon blacklist. 
 
-6. Check `fglrxinfo` output:\
-`fglrxinfo `
+6. Check **`fglrxinfo`** output:\
+**`fglrxinfo`**
 `display: :0  screen: 0`\
 `OpenGL vendor string: Advanced Micro Devices, Inc.`\
 `OpenGL renderer string: AMD Radeon R5 M255 `\
