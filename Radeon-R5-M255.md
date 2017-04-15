@@ -25,11 +25,13 @@ drm: radeon
 5. Restart your system to enable the radeon blacklist. 
 
 6. Check **`fglrxinfo`** output:\
-**`fglrxinfo`**
+**`fglrxinfo`**\
 `display: :0  screen: 0`\
 `OpenGL vendor string: Advanced Micro Devices, Inc.`\
 `OpenGL renderer string: AMD Radeon R5 M255 `\
 `OpenGL version string: 4.5.13399 Compatibility Profile Context 15.201.1151`
+
+I think after that **`LIBVA_DRIVER_NAME=fglrx vainfo`** should work, but not on my laptop(**HP ProBook 470 G2**) because i have only intel vga controller.
 
 ### helps links:
 * [Proprietary](https://wiki.debian.org/ATIProprietary)
