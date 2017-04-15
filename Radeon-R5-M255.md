@@ -18,7 +18,7 @@ drm: radeon
 2. Update the list of available packages. Install the appropriate linux-headers and fglrx-driver packages:\
 `aptitude update`\
 `aptitude -r install linux-headers-$(uname -r|sed 's,[^-]*-[^-]*-,,') fglrx-driver`
-3. Set Ati GPU as primary:\
+3. Set ATI GPU as primary video device:\
 `aticonfig --px-dgpu`
 4. Create an Xorg server configuration file:\
 `aticonfig --initial`
