@@ -1,5 +1,6 @@
 ## Specification:
 https://www.notebookcheck.net/AMD-Radeon-R5-M255.123971.0.html
+http://www.amd.com/en-us/products/graphics/notebook/r5-m200#
 
 ## Linux:
 ### Kernel drivers:
