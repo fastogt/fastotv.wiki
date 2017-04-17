@@ -6,6 +6,6 @@ https://www.notebookcheck.net/ARM-Mali-400-MP2.116279.0.html
 ### Kernel drivers:
 **Proprietary:**\
 video: mali\
-drm: mali_drm\
+drm: mali_drm
 
 ### Armbian:
