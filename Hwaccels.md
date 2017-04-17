@@ -20,7 +20,7 @@ https://www.x.org/wiki/RadeonFeature/
 * XvBA
 
 ## Install drivers:
-[Radeon R5 M255](https://github.com/fastogt/fastotv/wiki/Radeon-R5-M255)
+[Radeon R5 M255](https://github.com/fastogt/fastotv/wiki/Radeon-R5-M255)\
 [ARM Mali-400 MP2](https://github.com/fastogt/fastotv/wiki/Mali400MP2)
 
 ## OpenGL:
