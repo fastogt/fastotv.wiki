@@ -3,8 +3,11 @@
 * VAAPI
 ## Nvidia:
 * VDPAU
+* Cuvid
 ## ATI/AMD
 * XvBA
+## ARM
+* VDPAU
 ### helps links:
 https://www.x.org/wiki/RadeonFeature/
 
