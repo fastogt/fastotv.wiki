@@ -1,3 +1,6 @@
+## Specification:
+https://www.notebookcheck.net/AMD-Radeon-R5-M255.123971.0.html
+
 ## Linux:
 ### Kernel drivers:
 **Proprietary:**\
