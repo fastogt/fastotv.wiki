@@ -3,6 +3,7 @@ common:
 * https://forum.armbian.com/index.php/topic/1420-opengl-on-mali-gpu-bananapi-orangepi-pc-etc/
 * https://forum.armbian.com/index.php/topic/1950-orange-pi-pc-plus-armbian-guitarix-guitar-effectprocessor/page-2
 * https://www.mankier.com/4/fbturbo
+* https://askubuntu.com/questions/406166/how-can-i-configure-my-headless-server-to-connect-to-a-wireless-network-automati/406167#406167
 
 video mali:
 * https://archlinuxarm.org/forum/viewtopic.php?f=33&t=5979
