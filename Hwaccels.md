@@ -4,6 +4,7 @@
 ## Nvidia:
 * VDPAU
 * CUVID
+* CUDA
 ## ATI/AMD
 * XvBA
 ## ARM
@@ -15,6 +16,8 @@ https://www.x.org/wiki/RadeonFeature/
 ## Windows:
 ### Drivers: 
 * DXVA2
+* CUVID
+* CUDA
 
 ## Linux:
 ### Drivers:
@@ -22,6 +25,7 @@ https://www.x.org/wiki/RadeonFeature/
 * VDPAU
 * XvBA
 * CUVID
+* CUDA
 
 ## Install drivers:
 [Radeon R5 M255](https://github.com/fastogt/fastotv/wiki/Radeon-R5-M255)\
