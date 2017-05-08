@@ -7,4 +7,4 @@
 * KEY_UP => Volume UP
 * KEY_DOWN => Volume DOWN
 * KEY_MUTE => Mute
-* KEY_EXIT => Quit from app
+* KEY_EXIT => Quit from app + if device shutdown 
