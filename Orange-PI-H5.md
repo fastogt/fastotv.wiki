@@ -10,3 +10,4 @@
 * Hardware accelerated video decoding
 * Mali driver
 * HDMI audio output
+* can't poweroff
