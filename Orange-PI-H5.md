@@ -1,11 +1,9 @@
-## OS:
-* https://www.armbian.com/download/
-
 ## Hardware:
 * GPU: [mali](https://github.com/fastogt/fastotv/wiki/ARM-Mali-450-MP4) (not worked in FastoTV)
 * CPU: Cortex-A53
 * Sound: asound (not worked in FastoTV)
-
+## OS:
+* https://www.armbian.com/download/
 ## Limitation:
 * https://www.armbian.com/orange-pi-pc2/
 ### Features that do not work and will not be fixed anytime soon:
