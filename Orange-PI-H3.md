@@ -5,5 +5,5 @@
 ## OS:
 * https://www.armbian.com/download/
 ### Limitation:
-* GPU can handle HD quality video
-* CPU can handle SD quality video
+* GPU can decode without freezes HD quality video
+* CPU can decode without freezes SD quality video
