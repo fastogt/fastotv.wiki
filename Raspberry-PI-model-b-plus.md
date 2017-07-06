@@ -1,5 +1,5 @@
 # Hardware:
-* GPU: 
+* GPU: BCM2835 @ 250 MHz
 * CPU: ARM11
 * Sound: HDMI L/R Stereo
 ## OS:
