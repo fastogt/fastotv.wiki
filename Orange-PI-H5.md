@@ -4,6 +4,8 @@
 * Sound: HDMI L/R Stereo (not worked in FastoTV)
 ## OS:
 * https://www.armbian.com/download/
+* SDL2 video driver: X11
+
 ### Limitation:
 * https://www.armbian.com/orange-pi-pc2/
 ### Features that do not work and will not be fixed anytime soon:
