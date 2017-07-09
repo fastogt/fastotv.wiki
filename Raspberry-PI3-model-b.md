@@ -4,5 +4,7 @@
 * **Sound:** HDMI L/R Stereo
 ## OS:
 * https://www.raspberrypi.org/downloads/raspbian
+* SDL2 video driver: RPI
+
 ### Limitation:
 * raspbian 32 bit
