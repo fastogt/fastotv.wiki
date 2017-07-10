@@ -1,7 +1,7 @@
 # Hardware:
-* GPU: [mali](https://github.com/fastogt/fastotv/wiki/ARM-Mali-450-MP4) (not worked in FastoTV)
-* CPU: Cortex-A53
-* Sound: HDMI L/R Stereo (not worked in FastoTV)
+* **GPU**: [mali](https://github.com/fastogt/fastotv/wiki/ARM-Mali-450-MP4) (not worked in FastoTV)
+* **CPU**: Cortex-A53
+* **Sound**: HDMI L/R Stereo (not worked in FastoTV)
 ## OS:
 * https://www.armbian.com/download/
 * SDL2 video driver: X11
