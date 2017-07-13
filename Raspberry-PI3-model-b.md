@@ -10,5 +10,7 @@
 * raspbian 32 bit
 
 # Tests:
-[big_buck_bunny_1080p_h264](http://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_1080p_h264.mov)
+* **gpu_mem**: 512
+* **codec**: h264_mmal
+* **test link**: [big_buck_bunny_1080p_h264](http://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_1080p_h264.mov)
 ![big_buck_bunny_1080p_h264](http://fastotv.com/images/tests/rpi3b/rpi_3_1080p_hd.jpg)
