@@ -9,3 +9,8 @@
 ### Limitation:
 * GPU can decode without freezes HD quality video
 * CPU can decode without freezes SD quality video
+
+# Tests:
+* **codec**: hwaccel vdpau
+* **test link**: [big_buck_bunny_1080p_h264](http://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_1080p_h264.mov)
+![big_buck_bunny_1080p_h264](http://fastotv.com/images/tests/orange_pi_h3/orange_pi_one_1080p_hd.jpg)
