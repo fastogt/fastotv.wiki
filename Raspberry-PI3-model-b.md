@@ -9,6 +9,9 @@
 ### Limitation:
 * raspbian 32 bit
 
+## How to start:
+* simple type `fastotv`
+
 # Tests:
 * **gpu_mem**: 512
 * **codec**: h264_mmal
