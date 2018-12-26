@@ -1,1 +1,21 @@
-Now empty!
+Building IPTV
+==================
+
+Clone sources:
+-------------
+`git clone https://github.com/fastogt/fastotv`<br>
+`cd iptv`<br>
+`git submodule update --init --recursive`<br>
+`cd build`<br>
+
+Install FastoGT python scripts:
+-------------
+`git clone https://github.com/fastogt/pyfastogt`<br>
+`cd pyfastogt`<br>
+`python3 setup.py install`<br>
+`cd ../`<br>
+`rm -rf pyfastogt`<br>
+
+Build enviroment:
+-------------
+`./build_env.py`<br>
