@@ -1,10 +1,10 @@
-Building IPTV
+Building FastoTV
 ==================
 
 Clone sources:
 -------------
 `git clone https://github.com/fastogt/fastotv`<br>
-`cd iptv`<br>
+`cd fastotv`<br>
 `git submodule update --init --recursive`<br>
 `cd build`<br>
 
