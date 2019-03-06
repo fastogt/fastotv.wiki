@@ -18,7 +18,7 @@ Install FastoGT python scripts:
 
 Build enviroment:
 -------------
-`./build_env.py`<br>
+`python3 build_env.py`<br>
 
 Build solution:
 -------------
