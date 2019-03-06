@@ -19,3 +19,8 @@ Install FastoGT python scripts:
 Build enviroment:
 -------------
 `./build_env.py`<br>
+
+Build solution:
+-------------
+From build folder execute next:<br>
+`python3 build.py .. anonim_variables`
