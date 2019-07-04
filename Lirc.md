@@ -5,7 +5,7 @@
 `irrecord -H default -d /dev/lirc0 /etc/lirc/lircd.conf`
 * Start lirc service:
 `service lirc start`
-## [Our Lirc config](https://github.com/fastogt/fastotv/blob/master/install/fastotv/lircrc.conf.in)
+## [Our Lirc config](https://github.com/fastogt/fastotv/blob/master/install/fastotv/hardware/lirc/lircrc.conf.in)
 ### Keys:
 * KEY_OK => Pause/Resume channel
 * KEY_LEFT => Move to previous channel
