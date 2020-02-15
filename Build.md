@@ -23,4 +23,4 @@ Build enviroment:
 Build solution:
 -------------
 From build folder execute next:<br>
-`python3 build.py .. anonim_variables`
+`python3 build.py ..`
