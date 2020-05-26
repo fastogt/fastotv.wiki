@@ -1,4 +1,4 @@
-# Public API, client server communication via [JSON RPC](https://www.jsonrpc.org/specification) , but with some modification for TCP messages: first 4 bytes size of compressed(gzip) json message.
+# Public API, client-server communication via [JSON RPC](https://www.jsonrpc.org/specification), but with some modification for TCP messages: first 4 bytes size of the message and compressed(gzip) json payload.
 ## Commands:
 ### Required commands:
 * **Activate device**: `{ "jsonrpc": "2.0", "method": "client_activate_device", "id": "0000000000000000", "params": { "login": "anon@fastogt.com", "password": "2ae66f90b7788ab8950e8f81b829c947" } }`
