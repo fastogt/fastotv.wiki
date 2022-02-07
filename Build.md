@@ -10,7 +10,7 @@ Clone sources:
 
 Install FastoGT python scripts:
 -------------
-`git clone https://github.com/fastogt/pyfastogt`<br>
+`git clone https://gitlab.com/fastogt/pyfastogt`<br>
 `cd pyfastogt`<br>
 `python3 setup.py install`<br>
 `cd ../`<br>
